@@ -1,402 +1,142 @@
 <!DOCTYPE html>
 <html lang="uz">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bank Hotel — Toshkent markazidagi hashamatli mehmonxona</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23b8860b'><path d='M7 13c1.66 0 3-1.34 3-3S8.66 7 7 7s-3 1.34-3 3 1.34 3 3 3zm12-6h-8v7H3V5H1v15h2v-3h18v3h2v-9c0-2.21-1.79-4-4-4z'/></svg>">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sayyoh mehmonxonasi (Toxa) — Toshkent markazidagi mehmonxona, Amir Temur xiyobonidan 5 daqiqa</title>
+<meta name="description" content="Mehmonxona 42 xonali, shovqinli koʻchadan ichkarida joylashgan. Nonushta narx ichida, aeroportdan kutib olish esa oldindan buyurtma bilan.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<style>:root{--main:#854d0e;--dark:#221404;--accent:#0e7490;--soft:#fbf6ec;--font:'Manrope'}</style>
 </head>
 <body>
+<header class="top" id="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mark"><i class="fa-solid fa-hotel" aria-hidden="true"></i></span><span>Sayyoh mehmonxonasi <small>(Toxa)</small></span></a>
+    <nav class="nav" id="nav" aria-label="Asosiy menyu">
+      <a href="#xizmatlar">Xizmatlar</a><a href="#biz-haqimizda">Biz haqimizda</a><a href="#tartib">Qanday ishlaymiz</a><a href="#savollar">Savollar</a><a href="#aloqa">Aloqa</a>
+    </nav>
+    <a class="btn small" href="#aloqa">Band qilish</a>
+    <button class="burger" id="burger" type="button" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="nav"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+  </div>
+</header>
 
-  <!-- HEADER -->
-  <header class="header">
-    <div class="container nav-container">
-      <a href="#hero" class="logo">
-        <span class="logo-emblem"><i class="fa-solid fa-landmark" aria-hidden="true"></i></span>
-        <span class="logo-name">BANK HOTEL</span>
-      </a>
-
-      <input type="checkbox" id="menu-toggle" class="menu-toggle">
-      <label for="menu-toggle" class="burger-btn" aria-label="Menyuni ochish">
-        <span></span>
-        <span></span>
-        <span></span>
-      </label>
-
-      <nav class="nav-menu">
-        <a href="#haqimizda" class="nav-link">Mehmonxona haqida</a>
-        <a href="#xonalar" class="nav-link">Xonalar</a>
-        <a href="#xizmatlar" class="nav-link">Qulayliklar</a>
-        <a href="#restoran" class="nav-link">Restoran</a>
-        <a href="#fikrlar" class="nav-link">Fikrlar</a>
-        <a href="#bron" class="btn btn-gold nav-btn">Xona band qilish</a>
-      </nav>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="tag">Toshkent markazidagi mehmonxona, Amir Temur xiyobonidan 5 daqiqa</p>
+      <h1>Ish safari yoki oilaviy sayohat uchun markazda tinch xona</h1>
+      <p class="lead">Mehmonxona 42 xonali, shovqinli koʻchadan ichkarida joylashgan. Nonushta narx ichida, aeroportdan kutib olish esa oldindan buyurtma bilan.</p>
+      <div class="actions"><a class="btn" href="#aloqa">Band qilish</a><a class="btn ghost" href="#xizmatlar">Narxlarni koʻrish</a></div>
+      <ul class="facts"><li><i class="fa-solid fa-clock" aria-hidden="true"></i>Nonushta narx ichida</li><li><i class="fa-solid fa-location-dot" aria-hidden="true"></i>Aeroportgacha 20 daqiqa</li><li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Qabul 24 soat</li></ul>
     </div>
-  </header>
+    <figure class="hero-photo"><img src="img/c04.jpg" alt="Sayyoh mehmonxonasi" width="960" height="640"></figure>
+  </div>
+</section>
 
-  <!-- HERO -->
-  <section class="hero" id="hero">
-    <div class="container hero-grid">
-      <div class="hero-content">
-        <div class="hotel-stars">★★★★★ Hashamatli 5 yulduzli qulaylik</div>
-        <h1 class="hero-title">Shahar markazidagi xotirjamlik va yuksak mehmondoʻstlik</h1>
-        <p class="hero-desc">
-          Bank Hotel — klassik arxitektura, beqiyos servis, nafis interyer va poytaxtning eng nufuzli maskanlariga yaqin qulay joylashuv uygʻunligi.
-        </p>
-        <div class="hero-actions">
-          <a href="#bron" class="btn btn-gold btn-lg">Xona band qilish</a>
-          <a href="#xonalar" class="btn btn-outline-white btn-lg">Xonalarni koʻrish</a>
-        </div>
-        <div class="hero-amenities">
-          <span>✓ Bepul yuqori tezlikdagi Wi-Fi</span>
-          <span>✓ Shved stoli nonushtasi</span>
-          <span>✓ 24/7 konsyerj xizmati</span>
-        </div>
-      </div>
-
-      <div class="hero-visual">
-        <div class="suite-preview">
-          <div class="sp-badge">Ommabop lyuks</div>
-          <div class="suite-svg">
-            <svg viewBox="0 0 160 110" width="140" height="96" fill="none">
-              <!-- Bed / Room -->
-              <rect x="25" y="45" width="110" height="45" rx="6" fill="#1e293b" stroke="#d4af37" stroke-width="2"/>
-              <rect x="35" y="30" width="40" height="20" rx="4" fill="#334155"/>
-              <rect x="85" y="30" width="40" height="20" rx="4" fill="#334155"/>
-              <path d="M20 75H140V85H20V75Z" fill="#b8860b"/>
-              <circle cx="80" cy="20" r="8" fill="#d4af37" fill-opacity="0.3"/>
-            </svg>
-          </div>
-          <div class="suite-info">
-            <span class="suite-type">Panoramik koʻrinish</span>
-            <h3>Prezident Lyuks Xonasi</h3>
-            <p>Poytaxt manzarasi, shaxsiy jakuzi va keng mehmonxona zali bilan.</p>
-            <div class="suite-price-row">
-              <span class="sp-price">1 850 000 soʻm <small>/kecha</small></span>
-              <a href="#bron" class="btn btn-sm btn-gold">Tanlash</a>
-            </div>
-          </div>
-        </div>
-      </div>
+<section class="sec" id="xizmatlar">
+  <div class="wrap">
+    <div class="head"><h2>Xizmatlar va narxlar</h2><p>Narxlar 2026-yil uchun. Aniq summa buyurtma paytida kelishiladi.</p></div>
+    <div class="tabs" role="tablist"><button type="button" role="tab" data-g="" aria-selected="true">Hammasi</button><button type="button" role="tab" data-g="Xonalar" aria-selected="false">Xonalar</button><button type="button" role="tab" data-g="Qoʻshimcha xizmatlar" aria-selected="false">Qoʻshimcha xizmatlar</button></div>
+    <div class="items" id="items">
+      <article class="item" data-g="Xonalar">
+        <div><h3>Standart, bir kishilik</h3><p>18 m², ish stoli, tez Wi-Fi</p></div>
+        <div class="price"><b>750 000 soʻm</b><span>/ kecha</span><button type="button" class="pick" data-id="x0">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Xonalar">
+        <div><h3>Standart, ikki kishilik</h3><p>22 m², ikki alohida yoki bitta katta karavot</p></div>
+        <div class="price"><b>900 000 soʻm</b><span>/ kecha</span><button type="button" class="pick" data-id="x1">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Xonalar">
+        <div><h3>Oilaviy</h3><p>34 m², 4 kishigacha, ikki xona</p></div>
+        <div class="price"><b>1 400 000 soʻm</b><span>/ kecha</span><button type="button" class="pick" data-id="x2">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Xonalar">
+        <div><h3>Lyuks</h3><p>45 m², mehmonxona burchagi va katta vanna</p></div>
+        <div class="price"><b>1 900 000 soʻm</b><span>/ kecha</span><button type="button" class="pick" data-id="x3">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Qoʻshimcha xizmatlar">
+        <div><h3>Aeroport transferi</h3><p>Bir tomonga, ismingiz yozilgan lavha bilan</p></div>
+        <div class="price"><b>150 000 soʻm</b><span>/ yoʻl</span><button type="button" class="pick" data-id="x4">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Qoʻshimcha xizmatlar">
+        <div><h3>Majlislar xonasi</h3><p>20 kishilik, proyektor va choy</p></div>
+        <div class="price"><b>500 000 soʻm</b><span>/ soat</span><button type="button" class="pick" data-id="x5">Tanlash</button></div>
+      </article>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- BIZ HAQIMIZDA -->
-  <section class="section bg-light" id="haqimizda">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Bank Hotel tarixi</span>
-        <h2 class="section-title">Anʼanalar va zamonaviy servis uygʻunligi</h2>
-        <p class="section-desc">Biznes safari yoki oilaviy dam olish uchun poytaxtdagi eng munosib tanlov.</p>
-      </div>
-
-      <div class="hotel-about-grid">
-        <div class="hab-card">
-          <div class="hab-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></div>
-          <h3>Strategik joylashuv</h3>
-          <p>Aeroportdan 15 daqiqa, Amir Temur xiyoboni va biznes markazlarga piyoda 5 daqiqalik masofa.</p>
-        </div>
-        <div class="hab-card">
-          <div class="hab-icon"><i class="fa-solid fa-utensils" aria-hidden="true"></i></div>
-          <h3>Mualliflik restorani</h3>
-          <p>Yevropa va anʼanaviy oʻzbek oshxonasining eng sara noz-neʼmatlari yuqori darajada tayyorlanadi.</p>
-        </div>
-        <div class="hab-card">
-          <div class="hab-icon"><i class="fa-solid fa-person-swimming" aria-hidden="true"></i></div>
-          <h3>SPA va Fitnes majmuasi</h3>
-          <p>Yopiq basseyn, fin saunasi, turk hamomi va eng soʻnggi fitnes trenajyorlari mehmonlar ixtiyorida.</p>
-        </div>
-      </div>
+<section class="sec soft" id="biz-haqimizda">
+  <div class="wrap about">
+    <figure><img src="img/c10.jpg" alt="Sayyoh mehmonxonasi" loading="lazy" width="960" height="640"></figure>
+    <div>
+      <h2>Biznes mehmonlarni ham, oilalarni ham bilamiz</h2>
+      <p>Mehmonlarimizning yarmi ish safari bilan keladi, yarmi oilasi bilan dam olishga. Shuning uchun xonalarda ish stoli ham, bolalar uchun qoʻshimcha karavot ham bor. Qabulxonada shahar xaritasi va ochiq restoranlar roʻyxatini har kuni yangilab turamiz.</p>
+      <ul class="ticks"><li><i class="fa-solid fa-check" aria-hidden="true"></i>Kech chiqish 14:00 gacha bepul</li><li><i class="fa-solid fa-check" aria-hidden="true"></i>Kirlarni yuvish va dazmollash</li><li><i class="fa-solid fa-check" aria-hidden="true"></i>Avtoturargoh mehmonlar uchun bepul</li></ul>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- XONALAR -->
-  <section class="section" id="xonalar">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Yashash qulayligi</span>
-        <h2 class="section-title">Har bir didga mos xonalar toʻplami</h2>
-        <p class="section-desc">Barcha xonalarda shovqinsiz iqlim nazorati, ortopedik toʻshaklar va zamonaviy texnika mavjud.</p>
-      </div>
+<section class="sec" id="tartib">
+  <div class="wrap">
+    <div class="head"><h2>Qanday ishlaymiz</h2></div>
+    <ol class="steps"><li><i class="fa-solid fa-hand-pointer" aria-hidden="true"></i><h3>Sana va xona</h3><p>Formada tanlang</p></li><li><i class="fa-solid fa-comments" aria-hidden="true"></i><h3>Tasdiq</h3><p>Bir soat ichida xat yuboramiz</p></li><li><i class="fa-solid fa-clipboard-check" aria-hidden="true"></i><h3>Kutib olish</h3><p>Aeroport yoki vokzalda</p></li><li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><h3>Toʻlov</h3><p>Kelganda, naqd yoki karta</p></li></ol>
+  </div>
+</section>
 
-      <div class="rooms-grid">
-        <!-- Room 1 -->
-        <div class="room-card">
-          <div class="room-svg-box">
-            <span class="r-badge">Standart</span>
-            <div class="room-illustration"><i class="fa-solid fa-bed" aria-hidden="true"></i></div>
-          </div>
-          <div class="room-body">
-            <h3>Deluxe King Room</h3>
-            <p>28 kv.m, bitta katta ikki kishilik karavot, ish stoli va shinam dush xonasi.</p>
-            <div class="room-features">
-              <span><i class="fa-solid fa-user" aria-hidden="true"></i> 2 kishi</span>
-              <span><i class="fa-solid fa-wifi" aria-hidden="true"></i> Bepul Wi-Fi</span>
-              <span><i class="fa-solid fa-mug-hot" aria-hidden="true"></i> Kofe mashina</span>
-            </div>
-            <div class="room-bottom">
-              <span class="r-price">750 000 soʻm <small>/kecha</small></span>
-              <a href="#bron" class="btn btn-sm btn-outline-dark">Band qilish</a>
-            </div>
-          </div>
-        </div>
+<section class="sec soft" id="savollar">
+  <div class="wrap narrow">
+    <div class="head"><h2>Koʻp beriladigan savollar</h2></div>
+    <details open><summary>Oldindan toʻlov kerakmi?</summary><p>Yoʻq, toʻlov kelganingizda. Bayram va koʻrgazma kunlari bir kechalik toʻlov soʻraladi.</p></details>
+    <details><summary>Bolalar uchun narx qanday?</summary><p>6 yoshgacha bepul, qoʻshimcha karavot 150 000 soʻm.</p></details>
+    <details><summary>Hisob-faktura berasizlarmi?</summary><p>Ha, kompaniyalar uchun hisob-faktura va shartnoma beramiz.</p></details>
+  </div>
+</section>
 
-        <!-- Room 2 -->
-        <div class="room-card featured-room">
-          <div class="room-svg-box">
-            <span class="r-badge bg-gold">Tavsiya etiladi</span>
-            <div class="room-illustration"><i class="fa-solid fa-couch" aria-hidden="true"></i></div>
-          </div>
-          <div class="room-body">
-            <h3>Executive Business Suite</h3>
-            <p>45 kv.m, alohida yotoqxona va muzokara oʻtkazish uchun shinam mehmonxona zali.</p>
-            <div class="room-features">
-              <span><i class="fa-solid fa-user" aria-hidden="true"></i> 2-3 kishi</span>
-              <span><i class="fa-solid fa-egg" aria-hidden="true"></i> Nonushta ichida</span>
-              <span><i class="fa-solid fa-martini-glass" aria-hidden="true"></i> Mini-bar</span>
-            </div>
-            <div class="room-bottom">
-              <span class="r-price">1 200 000 soʻm <small>/kecha</small></span>
-              <a href="#bron" class="btn btn-sm btn-gold">Band qilish</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Room 3 -->
-        <div class="room-card">
-          <div class="room-svg-box">
-            <span class="r-badge">Lyuks</span>
-            <div class="room-illustration"><i class="fa-solid fa-crown" aria-hidden="true"></i></div>
-          </div>
-          <div class="room-body">
-            <h3>Royal Family Suite</h3>
-            <p>65 kv.m, 2 ta alohida yotoqxona, keng balkon va panoramik shahar koʻrinishi.</p>
-            <div class="room-features">
-              <span><i class="fa-solid fa-user" aria-hidden="true"></i> 4 kishigacha</span>
-              <span><i class="fa-solid fa-bath" aria-hidden="true"></i> Katta vanna</span>
-              <span><i class="fa-solid fa-person-swimming" aria-hidden="true"></i> SPA bepul</span>
-            </div>
-            <div class="room-bottom">
-              <span class="r-price">1 650 000 soʻm <small>/kecha</small></span>
-              <a href="#bron" class="btn btn-sm btn-outline-dark">Band qilish</a>
-            </div>
-          </div>
-        </div>
-      </div>
+<section class="sec dark" id="aloqa">
+  <div class="wrap contact">
+    <div>
+      <h2>Xona band qilish</h2>
+      <p>Formani toʻldiring, ish vaqtida 15 daqiqa ichida qoʻngʻiroq qilamiz.</p>
+      <ul class="info">
+        <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+998712306464">+998 71 230 64 64</a></li>
+        <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Toshkent, Mirobod tumani, Shahrisabz koʻchasi, 15-uy<small>Moʻljal: «Amir Temur xiyoboni» metrosi</small></span></li>
+        <li><i class="fa-solid fa-clock" aria-hidden="true"></i>Qabul 24 soat</li>
+        <li><i class="fa-solid fa-envelope" aria-hidden="true"></i>bron@sayyoh-namuna.uz</li>
+        <li><i class="fa-brands fa-telegram" aria-hidden="true"></i>Telegram: @sayyoh_hotel</li>
+      </ul>
     </div>
-  </section>
-
-  <!-- QULAYLIKLAR / XIZMATLAR -->
-  <section class="section bg-light" id="xizmatlar">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Mehmonlar uchun</span>
-        <h2 class="section-title">Yuqori toifadagi xizmatlar majmui</h2>
-        <p class="section-desc">Sizning qulayligingiz uchun har bir detal oʻylab chiqilgan.</p>
+    <form class="form" id="form" novalidate>
+      <label>Ismingiz<input id="f-name" name="name" autocomplete="name" placeholder="Masalan: Dilnoza" required></label>
+      <label>Telefon raqamingiz<input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+998 90 123 45 67" required></label>
+      <label>Xizmat<select id="f-item" name="item"><option value="x0">Standart, bir kishilik — 750 000 soʻm</option><option value="x1">Standart, ikki kishilik — 900 000 soʻm</option><option value="x2">Oilaviy — 1 400 000 soʻm</option><option value="x3">Lyuks — 1 900 000 soʻm</option><option value="x4">Aeroport transferi — 150 000 soʻm</option><option value="x5">Majlislar xonasi — 500 000 soʻm</option></select></label>
+      <div class="row2">
+        <label>Kechalar soni<input id="f-extra" name="extra" type="number" min="1" value="2"></label>
+        <label>Kelish sanasi<input id="f-date" name="date" type="date"></label>
       </div>
+      <label>Izoh<textarea id="f-note" name="note" rows="3" placeholder="Qoʻshimcha istaklaringiz"></textarea></label>
+      <p class="sum" id="sum" aria-live="polite"></p>
+      <button class="btn wide" type="submit">Band qilish</button>
+      <p class="msg" id="msg" role="status"></p>
+    </form>
+  </div>
+</section>
 
-      <div class="amenities-grid">
-        <div class="am-item">
-          <div class="am-icon"><i class="fa-solid fa-car" aria-hidden="true"></i></div>
-          <h3>Aeroport transferi</h3>
-          <p>Aeroportdan qulay premium avtomobilda kutib olish va kuzatib qoʻyish.</p>
-        </div>
-        <div class="am-item">
-          <div class="am-icon"><i class="fa-solid fa-briefcase" aria-hidden="true"></i></div>
-          <h3>Konferens zallari</h3>
-          <p>150 kishilik zamonaviy audio-video uskunalar bilan jihozlangan biznes tadbirlar zali.</p>
-        </div>
-        <div class="am-item">
-          <div class="am-icon"><i class="fa-solid fa-bell-concierge" aria-hidden="true"></i></div>
-          <h3>24/7 Room Service</h3>
-          <p>Istalgan vaqtda xonangizga issiq taomlar va ichimliklarni yetkazib berish.</p>
-        </div>
-        <div class="am-item">
-          <div class="am-icon"><i class="fa-solid fa-square-parking" aria-hidden="true"></i></div>
-          <h3>Xavfsiz avtoturargoh</h3>
-          <p>Kuzatuv kameralari bilan jihozlangan 24 soatlik yerosti bepul toʻxtash joyi.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- RESTORAN -->
-  <section class="section" id="restoran">
-    <div class="container rest-wrapper">
-      <div class="rest-info">
-        <span class="sub-title">Restoran & Bar</span>
-        <h2 class="section-title">"The Bank" panoramik restorani</h2>
-        <p class="rest-desc">
-          Mehmonxonamizning yuqori qavatida joylashgan restoranda eng nozik taʼmli Yevropa taomlari, mualliflik kokteyllari va shahar chiroqlarining unutilmas manzarasi kutmoqda.
-        </p>
-        <div class="rest-schedule">
-          <p><strong>Nonushta (Shved stoli):</strong> 07:00 — 10:30</p>
-          <p><strong>A la Carte kechki ovqat:</strong> 18:00 — 23:00</p>
-        </div>
-        <a href="#bron" class="btn btn-gold">Stol band qilish</a>
-      </div>
-
-      <div class="rest-card-box">
-        <div class="rest-spec-card">
-          <div class="rsc-tag">Bosh oshpazdan</div>
-          <h3>Ribeye steyki & Qovurilgan qushqoʻnmas</h3>
-          <p>Marmar goʻsht, qizil vino sousi va yangi ziravorlar bilan.</p>
-          <div class="rsc-price">185 000 soʻm</div>
-        </div>
-        <div class="rest-spec-card">
-          <div class="rsc-tag">Yengil tanlov</div>
-          <h3>Oʻrta yer dengizi dengiz mahsulotlari</h3>
-          <p>Qisqichbaqa, midiya va losos sarimsoqli limon sousida.</p>
-          <div class="rsc-price">165 000 soʻm</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FIKRLAR -->
-  <section class="section bg-light" id="fikrlar">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Mehmonlar taassuroti</span>
-        <h2 class="section-title">Bizda yashagan mehmonlarning fikrlari</h2>
-        <p class="section-desc">Xalqaro delegatsiyalar va sayohatchilar eʼtirofi.</p>
-      </div>
-
-      <div class="reviews-grid">
-        <div class="rev-card">
-          <div class="r-stars">★★★★★</div>
-          <p class="r-text">"Toshkentga xizmat safari bilan kelganimda 4 kun turdim. Xona juda toza, karavot qulay, nonushtasi esa poytaxtdagi eng xilma-xili deb bemalol ayta olaman."</p>
-          <div class="r-author">
-            <strong>Azimjon Fayziyev</strong>
-            <span>Xalqaro moliya tahlilchisi</span>
-          </div>
-        </div>
-
-        <div class="rev-card">
-          <div class="r-stars">★★★★★</div>
-          <p class="r-text">"Konferens zalida 80 kishilik seminar oʻtkazdik. Tashkiliy ishlar aʼlo darajada bajarildi. Xodimlar juda eʼtiborli va muloyim. Katta rahmat."</p>
-          <div class="r-author">
-            <strong>Shahlo Mirahmedova</strong>
-            <span>HR-direktor, Toshkent</span>
-          </div>
-        </div>
-
-        <div class="rev-card">
-          <div class="r-stars">★★★★★</div>
-          <p class="r-text">"Panoramik restoran manzarasi va taomlari juda yoqdi. SPA markazidagi basseyn va sauna ham toza, shovqinsiz va sokin. Albatta yana qaytamiz."</p>
-          <div class="r-author">
-            <strong>Nodirbek Qosimov</strong>
-            <span>Sayohatchi, Buxoro</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- BRON / FORMA -->
-  <section class="section" id="bron">
-    <div class="container">
-      <div class="booking-hotel-box">
-        <div class="bh-text">
-          <span class="sub-title text-gold">Tezkor band qilish</span>
-          <h2 class="bh-title">Bank Hotelʼda unutilmas kunlarni oʻtkazing</h2>
-          <p class="bh-desc">
-            Sana va xona turini tanlang. Qabul boʻlimimiz 5 daqiqada siz bilan bogʻlanib, bandlovni tasdiqlaydi.
-          </p>
-          <div class="bh-contacts">
-            <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Toshkent sh., Mirobod tumani, Shahrisabz koʻchasi, 15-uy</p>
-            <p><i class="fa-solid fa-phone" aria-hidden="true"></i> +998 71 200 77 00</p>
-            <p><i class="fa-solid fa-envelope" aria-hidden="true"></i> reservation@bankhotel-namuna.uz</p>
-          </div>
-        </div>
-
-        <div class="bh-form-box">
-          <form class="hotel-form" action="#bron" method="get">
-            <div class="form-group">
-              <label for="h-name">Mehmonning toʻliq ismi</label>
-              <input type="text" id="h-name" placeholder="Masalan: Elyorbek Karimov" required>
-            </div>
-            <div class="form-group">
-              <label for="h-phone">Telefon raqami</label>
-              <input type="tel" id="h-phone" placeholder="+998 90 123 45 67" required>
-            </div>
-            <div class="form-group">
-              <label for="h-room">Xona toifasi</label>
-              <select id="h-room">
-                <option value="deluxe">Deluxe King Room (750 000 soʻm)</option>
-                <option value="business">Executive Business Suite (1 200 000 soʻm)</option>
-                <option value="family">Royal Family Suite (1 650 000 soʻm)</option>
-                <option value="president">Prezident Lyuks (1 850 000 soʻm)</option>
-              </select>
-            </div>
-            <div class="form-row">
-              <div class="form-group">
-                <label for="h-in">Kirish sanasi</label>
-                <input type="date" id="h-in">
-              </div>
-              <div class="form-group">
-                <label for="h-out">Chiqish sanasi</label>
-                <input type="date" id="h-out">
-              </div>
-            </div>
-            <button type="submit" class="btn btn-gold btn-block btn-lg">Xonani band qilish</button>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <div class="logo">
-            <span class="logo-emblem"><i class="fa-solid fa-landmark" aria-hidden="true"></i></span>
-            <span class="logo-name text-white">BANK HOTEL</span>
-          </div>
-          <p class="brand-info">
-            Toshkentning yuragidagi hashamat, yuqori darajadagi mehmondoʻstlik va sokinlik maskani.
-          </p>
-        </div>
-
-        <div class="footer-col">
-          <h4>Boʻlimlar</h4>
-          <ul>
-            <li><a href="#haqimizda">Mehmonxona haqida</a></li>
-            <li><a href="#xonalar">Xonalar toʻplami</a></li>
-            <li><a href="#xizmatlar">Qulayliklar</a></li>
-            <li><a href="#restoran">Restoran & Bar</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4>Qulayliklar</h4>
-          <ul>
-            <li><a href="#xizmatlar">SPA & Basseyn</a></li>
-            <li><a href="#xizmatlar">Konferens-zal</a></li>
-            <li><a href="#xizmatlar">Aeroport transferi</a></li>
-            <li><a href="#bron">Xona band qilish</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4>Aloqa</h4>
-          <p>Toshkent sh., Shahrisabz koʻchasi, 15-uy</p>
-          <p>+998 71 200 77 00</p>
-          <p>24/7 qabul xizmati</p>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <p>&copy; 2026 Bank Hotel. Barcha huquqlar himoyalangan.</p>
-        <p class="demo-notice">Bu namunaviy dizayn</p>
-      </div>
-    </div>
-  </footer>
-
+<footer class="foot">
+  <div class="wrap fgrid">
+    <div><a class="logo" href="#top"><span class="mark"><i class="fa-solid fa-hotel" aria-hidden="true"></i></span><span>Sayyoh mehmonxonasi <small>(Toxa)</small></span></a><p>Toshkent markazidagi mehmonxona, Amir Temur xiyobonidan 5 daqiqa.</p></div>
+    <div><h3>Boʻlimlar</h3><a href="#xizmatlar">Xizmatlar</a><a href="#biz-haqimizda">Biz haqimizda</a><a href="#savollar">Savollar</a><a href="#aloqa">Aloqa</a></div>
+    <div><h3>Aloqa</h3><span>+998 71 230 64 64</span><span>Qabul 24 soat</span></div>
+  </div>
+  <div class="wrap fine">
+    <p>UI namunasi: kompaniya, manzil, telefon va narxlar namuna uchun yozilgan.</p>
+    <p>Suratlar: <a href="https://commons.wikimedia.org/wiki/File:Entrance_lobby_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg">Basile Morin</a>, CC BY-SA 4.0; <a href="https://commons.wikimedia.org/wiki/File:Hotel_Room_with_queen_size_bed.jpg">Tim36272</a>, CC BY-SA 3.0 — Wikimedia Commons.</p>
+  </div>
+</footer>
+<script>window.ITEMS=[{"id":"x0","name":"Standart, bir kishilik","price":750000},{"id":"x1","name":"Standart, ikki kishilik","price":900000},{"id":"x2","name":"Oilaviy","price":1400000},{"id":"x3","name":"Lyuks","price":1900000},{"id":"x4","name":"Aeroport transferi","price":150000},{"id":"x5","name":"Majlislar xonasi","price":500000}];</script>
+<script src="app.js"></script>
 </body>
 </html>
-
